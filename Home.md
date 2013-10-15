@@ -10,9 +10,10 @@ Bienvenue sur le wiki de KCC, notre base de connaissance !
 
 ## Infos pratiques
 
-[Discussions diverses volatiles (HipChat) ](www.hipchat.com/gC0fRvZHc)
+* communication équipe [Discussions diverses volatiles (HipChat) ](www.hipchat.com/gC0fRvZHc)
 * pour les notifications / points importants/ urgentes @all
 
+* check payment: à l'arrivé les parents presentent la confirmation de payment sur eventbrite
 
 * imprimer les authorisations
 
@@ -22,14 +23,15 @@ Bienvenue sur le wiki de KCC, notre base de connaissance !
 
 * les ordis/jeux
 
-    Tout est dans le placard avec une etiquette KCC. Pensez à les remettre exactement au même endroit après utilisation (sinon c'est vite le bordel).
+    Tout est dans le placard avec une etiquette KCC. Pensez à les remettre exactement au même endroit après utilisation (sinon c'est vite le bordel). 
 
 * salles
 
 [Paris](http://doodle.com/fh6re8unn3b8ue83)
+
 [Montreuil](http://doodle.com/cykrg3pg9t63c5kt?)
 
-	Utilisez le doodle pour annoncer à l'avance de sa dispo.
+Utilisez le doodle pour annoncer à l'avance de sa dispo.
 
 ## Wiki
 
