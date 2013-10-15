@@ -6,12 +6,30 @@ Bienvenue sur le wiki de KCC, notre base de connaissance !
 
 [Intro - Pourquoi apprendre la programmation à des enfants ?](https://github.com/zakkabakka/KCC/wiki/Pourquoi-apprendre-la-programmation-%C3%A0-des-enfants-%3F)
 
-## Orga
-
 [Google Drive Scratch - Base de connaissances](https://drive.google.com/?usp=folder&authuser=1#folders/0B_FtwkcEFzdoSElIcm51Sk9sbk0)
+
+## Infos pratiques
 
 [Discussions diverses volatiles (HipChat) ](www.hipchat.com/gC0fRvZHc)
 * pour les notifications / points importants/ urgentes @all
+
+
+* imprimer
+
+    L'imprimante du milieu de l'open space est une imprimante réseau qui fonctionne avec IPP. IPP est un protocole universel, vous trouverez facilement des instructions pour votre plateforme.
+
+	Son addresse IP est `192.168.1.26` et son nom est « Xerox_Phaser_3150 ». Son URL est `http://192.168.1.26:631/printers/Xerox_Phaser_3150`. Certains OS vont vous parler d'« emplacement » de l'imprimante. Cela fait référence au lieu physique ou elle est placée, pas à son addresse.
+
+* les câbles
+
+    Tout est dans les placards du fond. Pensez à les remettre exactement au même endroit après utilisation (sinon c'est vite le bordel).
+
+* salles
+
+[Paris](http://doodle.com/fh6re8unn3b8ue83)
+[Montreuil](http://doodle.com/cykrg3pg9t63c5kt?)
+
+	Utilisez le doodle pour annoncer à l'avance de sa dispo.
 
 ## Wiki
 
