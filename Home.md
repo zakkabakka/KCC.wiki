@@ -1,10 +1,10 @@
 Bienvenue sur le wiki de KCC, notre base de connaissance !
 
-## Ressources
+## Ressources d'apprentissage
 
 [Support pour les formateurs débutants] (https://github.com/zakkabakka/KCC/wiki/Support-formateur)
 
-[Pourquoi apprendre la programmation à des enfants ?](https://github.com/zakkabakka/KCC/wiki/Pourquoi-apprendre-la-programmation-%C3%A0-des-enfants-%3F)
+[Intro - Pourquoi apprendre la programmation à des enfants ?](https://github.com/zakkabakka/KCC/wiki/Pourquoi-apprendre-la-programmation-%C3%A0-des-enfants-%3F)
 
 ## Orga
 
