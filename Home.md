@@ -33,6 +33,13 @@ Bienvenue sur le wiki de KCC, notre base de connaissance !
 
 Utilisez le doodle pour annoncer à l'avance de sa dispo.
 
+## Comptes
+
+[blog](http://kidscodingclub.org)
+[Slideshare] (http://slideshare.net) : login : stephie@kidscodingclub.org / pass : stephieKCC
+
+
 ## Wiki
 
 [écrire en Markdown ](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet): GitHub utilise le langage Markdown un peu partout (dans le wiki, dans les commentaires, etc.), et c'est le format privilégié pour rédiger des documents
+
