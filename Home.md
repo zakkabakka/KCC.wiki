@@ -14,15 +14,15 @@ Bienvenue sur le wiki de KCC, notre base de connaissance !
 * pour les notifications / points importants/ urgentes @all
 
 
-* imprimer
+* imprimer les authorisations
 
     L'imprimante du milieu de l'open space est une imprimante réseau qui fonctionne avec IPP. IPP est un protocole universel, vous trouverez facilement des instructions pour votre plateforme.
 
 	Son addresse IP est `192.168.1.26` et son nom est « Xerox_Phaser_3150 ». Son URL est `http://192.168.1.26:631/printers/Xerox_Phaser_3150`. Certains OS vont vous parler d'« emplacement » de l'imprimante. Cela fait référence au lieu physique ou elle est placée, pas à son addresse.
 
-* les câbles
+* les ordis/jeux
 
-    Tout est dans les placards du fond. Pensez à les remettre exactement au même endroit après utilisation (sinon c'est vite le bordel).
+    Tout est dans le placard avec une etiquette KCC. Pensez à les remettre exactement au même endroit après utilisation (sinon c'est vite le bordel).
 
 * salles
 
