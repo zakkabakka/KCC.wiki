@@ -36,6 +36,7 @@ Utilisez le doodle pour annoncer à l'avance de sa dispo.
 ## Comptes
 
 [blog](http://kidscodingclub.org)
+
 [Slideshare] (http://slideshare.net) : login : stephie@kidscodingclub.org / pass : stephieKCC
 
 
