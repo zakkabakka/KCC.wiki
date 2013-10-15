@@ -12,3 +12,7 @@ Bienvenue sur le wiki de KCC, notre base de connaissance !
 
 [Discussions diverses volatiles (HipChat) ](www.hipchat.com/gC0fRvZHc)
 * pour les notifications / points importants/ urgentes @all
+
+## Wiki
+
+[écrire en Markdown ](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet): GitHub utilise le langage Markdown un peu partout (dans le wiki, dans les commentaires, etc.), et c'est le format privilégié pour rédiger des documents
