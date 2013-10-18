@@ -10,6 +10,8 @@ Bienvenue sur le wiki de KCC, notre base de connaissance !
 
 ## Infos pratiques
 
+* [les inscrits à checker avant de booker l'équipe](https://docs.google.com/spreadsheet/ccc?key=0AgYXMtn2-xBBdHVsa1puRmgtY1RmSV9ZMTc2d1hyV1E&usp=sharing)
+
 * communication équipe [Discussions diverses volatiles (HipChat) ](www.hipchat.com/gC0fRvZHc)
 * pour les notifications / points importants/ urgentes @all
 
@@ -43,4 +45,3 @@ Utilisez le doodle pour annoncer à l'avance de sa dispo.
 ## Wiki
 
 [écrire en Markdown ](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet): GitHub utilise le langage Markdown un peu partout (dans le wiki, dans les commentaires, etc.), et c'est le format privilégié pour rédiger des documents
-
