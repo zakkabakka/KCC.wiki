@@ -8,6 +8,14 @@ Bienvenue sur le wiki de KCC, notre base de connaissance !
 
 [Google Drive Scratch - Base de connaissances](https://drive.google.com/?usp=folder&authuser=1#folders/0B_FtwkcEFzdoSElIcm51Sk9sbk0)
 
+Parcours Scratch
+
+Parcours Lego
+
+Parcours impression 3D
+
+Parcours DIY
+
 ## Infos pratiques
 
 * [les inscrits à checker avant de booker l'équipe](https://docs.google.com/spreadsheet/ccc?key=0AgYXMtn2-xBBdHVsa1puRmgtY1RmSV9ZMTc2d1hyV1E&usp=sharing)
