@@ -8,7 +8,7 @@ Bienvenue sur le wiki de KCC, notre base de connaissance !
 
 [Google Drive Scratch - Base de connaissances](https://drive.google.com/?usp=folder&authuser=1#folders/0B_FtwkcEFzdoSElIcm51Sk9sbk0)
 
-Parcours Scratch
+[Parcours Scratch](https://github.com/zakkabakka/KCC/wiki/Parcours-Scratch)
 
 Parcours Lego
 
