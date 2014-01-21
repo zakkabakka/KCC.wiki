@@ -4,6 +4,7 @@
 
 * Scratch et LEGO
 Scratch et WeDo : les ressources sont [ici] (http://info.scratch.mit.edu/wedo) et [là] (http://info.scratch.mit.edu/WeDo/Tutorial)
+
 Scratch et Mindstorm : utiliser [Enchanting](http://enchanting.robotclub.ab.ca/) + ressource [PDF](http://enchanting.robotclub.ab.ca/dl109)ou [vidéo](http://makezine.com/2013/02/15/using-scratch-to-control-mindstorms-robots/)
 
 * Scratch et Arduino : uttiliser [S4A] (http://s4a.cat/) + [ressources et exercices résolus](http://s4a.cat/downloads/s4a-workshop.zip)
