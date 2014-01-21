@@ -16,6 +16,8 @@ Parcours impression 3D
 
 Parcours DIY
 
+Parcours Code
+
 ## Infos pratiques
 
 * [les inscrits à checker avant de booker l'équipe](https://docs.google.com/spreadsheet/ccc?key=0AgYXMtn2-xBBdHVsa1puRmgtY1RmSV9ZMTc2d1hyV1E&usp=sharing)
