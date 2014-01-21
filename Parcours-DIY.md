@@ -1,6 +1,12 @@
 ### Session découverte
 ### 4 ou 8 Sessions d'initiation Electricité
-### 4 sessions microcontrôlleurs
+### 4 ou 8 sessions microcontrôlleurs
+### 8 sessions Arduino 
+
+**Ressources**
+
+**OpenClassroom Arduino** 
+* [Bien commencer en électronique et en programmation](http://fr.openclassrooms.com/sciences/cours/arduino-pour-bien-commencer-en-electronique-et-en-programmation)
 
 **Bases de l'électronique :**
 * [Sources d'énergie] (http://www.didel.com/profsTM/SourcesEnergie.pdf)
@@ -12,6 +18,5 @@
 * [Bases de logique] (http://www.reds.ch/share/cours/BSL/PorteLogique_Boole.pdf)
 * [Systèmes logiques] (http://www.pyr.ch/SystemesLogiquesWH.pdf)
 * [Simulateur logique] (http://www.pyr.ch/logisim_goes_fpga_2_9_12.jar)
-
 * [Support de cours sur l'électricité] (https://learn.sparkfun.com/tutorials)
 
