@@ -10,7 +10,7 @@ Bienvenue sur le wiki de KCC, notre base de connaissance !
 
 [Parcours Scratch](https://github.com/zakkabakka/KCC/wiki/Parcours-Scratch)
 
-Parcours Lego
+[Parcours Lego] (https://github.com/zakkabakka/KCC/wiki/Parcours-Lego)
 
 Parcours impression 3D
 
