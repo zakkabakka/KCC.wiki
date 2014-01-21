@@ -15,15 +15,10 @@ L'utilité est sans doute quelque chose que l'on perçoit mal lorsque l'on débu
 Le système Arduino nous permet de réaliser un grand nombre de choses, qui ont une application dans tous les domaines ! Je vous l'ai dit, l'étendue de l'utilisation de l'Arduino est gigantesque. Pour vous donner quelques exemples, vous pouvez :
 
 * contrôler les appareils domestiques
-
 * fabriquer votre propre robot
-
 * faire un jeu de lumières
-
 * communiquer avec l'ordinateur
-
 * télécommander un appareil mobile (modélisme)
-
 * etc.
 
 Avec Arduino, nous allons faire des systèmes électroniques tels qu'une bougie électronique, une calculatrice simplifiée, un synthétiseur, etc. Tous ces systèmes seront conçus avec pour base une carte Arduino et un panel assez large de composants électroniques.
@@ -89,9 +84,7 @@ Le projet Arduino est libre et les schémas des cartes circulent librement sur i
 Il y a trois types de cartes :
 
 * Lesdites « officielles » qui sont fabriquées en Italie par le fabricant officiel : Smart Projects
-
 * Lesdits « compatibles » qui ne sont pas fabriqués par Smart Projects, mais qui sont totalement compatibles avec les Arduino officielles.
-
 * Les « autres » fabriquées par diverse entreprise et commercialisées sous un nom différent (Freeduino, Seeduino, Femtoduino, ...).
 
 ### Les différentes cartes
@@ -99,11 +92,9 @@ Il y a trois types de cartes :
 Des cartes Arduino il en existe beaucoup ! Peut-être une centaine toutes différentes ! 
 
 * La carte Uno et Duemilanove
-
 Nous choisirons d'utiliser la carte portant le nom de « Uno » ou « Duemilanove ». Ces deux versions sont presque identiques.
 
 * La carte Mega
-
 La carte Arduino Mega est une autre carte qui offre toutes les fonctionnalités des précédentes, mais avec des options en plus. On retrouve notamment un nombre d’entrées et de sorties plus importantes ainsi que plusieurs liaisons séries. En revanche, le prix est plus élevé : plus de 50 € !
 
 
