@@ -2,6 +2,8 @@
 
 ### [Parcours initiation 8 séances](https://docs.google.com/document/d/18NTn_QOEjeDfEwpvG6DJzThbhnpDeT5In3e0gw6ww_0)
 
+* [Ressources pédagogiques et projets à réaliser] (http://squeaki.recitmst.qc.ca/PageAccueil)
+
 * Scratch et LEGO WeDo : les ressources sont [ici] (http://info.scratch.mit.edu/wedo) et [là] (http://info.scratch.mit.edu/WeDo/Tutorial)
 
 * Scratch et LEGO Mindstorm : utiliser [Enchanting](http://enchanting.robotclub.ab.ca/) + ressource [PDF](http://enchanting.robotclub.ab.ca/dl109)ou [vidéo](http://makezine.com/2013/02/15/using-scratch-to-control-mindstorms-robots/)
