@@ -1,6 +1,9 @@
 Session découverte
 
-Sessions Initiation
+Sessions Initiation (8 sessions)
+* [Niveau 1] (http://roboticfga.weebly.com/cours-1-programmation-et-construction.html)
+* [Niveau 2] (http://roboticfga.weebly.com/cours-2.html)
+* [Ressources] (http://roboticfga.weebly.com/robotique-en-math.html)
 
 * Scratch et LEGO WeDo : les ressources sont [ici] (http://info.scratch.mit.edu/wedo) et [là] (http://info.scratch.mit.edu/WeDo/Tutorial)
 
