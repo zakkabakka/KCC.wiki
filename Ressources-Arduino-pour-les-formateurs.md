@@ -11,3 +11,6 @@
 * [Un bout de code KeyPress] (http://arduino.cc/en/Reference/KeyboardPress)
 * [Un tutorial vidéo pour Leonardo as a keyboard] (http://www.youtube.com/watch?v=0fjuJOkk8y4)
 
+**Boutique Paris**
+* [HackSpark] (http://hackspark.fr/fr/)
+
