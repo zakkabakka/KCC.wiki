@@ -7,8 +7,10 @@ Se servir du plan de montage afin de  monter le robot : un assembleur et un maga
 S’assurer d’inverser les rôles.
 Utiliser le vocabulaire approprié.
 Cliquer sur lien afin d'accéder au plan du montage.
+
  [Plan de Montage](http://roboticfga.weebly.com/uploads/1/0/5/4/10544324/expressbot_montage_final_noms_pieces.pdf)
-Cliquer sur l'image pour accéder au plan.
+
+
 Retour réflexif
 
     Pistes de réflexion
