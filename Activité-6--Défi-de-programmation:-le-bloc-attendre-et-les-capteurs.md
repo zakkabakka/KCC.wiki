@@ -10,7 +10,9 @@ Il est possible d'utiliser, avec ce bloc, l'information provenant des différent
 Ces capteurs agissent donc comme vos sens.
 
 1. Ouverture de la palette entière de blocs.
+
  ![photo](http://roboticfga.weebly.com/uploads/1/0/5/4/10544324/7356564_orig.png)
+
 2. Chaque bloc porte le logo de la catégorie de blocs à laquelle il appartient.
   
  ![photo](http://roboticfga.weebly.com/uploads/1/0/5/4/10544324/3289532_orig.png)
@@ -20,7 +22,6 @@ Ces capteurs agissent donc comme vos sens.
  ![photo](http://roboticfga.weebly.com/uploads/1/0/5/4/10544324/5215235.png?200)
 
 4. Paramètres du bloc: choix du capteur.
-
 
  ![photo](http://roboticfga.weebly.com/uploads/1/0/5/4/10544324/9860274.png?380)
 
@@ -34,21 +35,24 @@ Bloc de programmation
 
 Capteur sonore
 Le capteur sonore peut mesurer des niveaux de pression acoustique jusqu'à 90 dB. Cette intensité est affichée en %. Il se branche dans le port 2.
+
  ![photo](http://roboticfga.weebly.com/uploads/1/0/5/4/10544324/7493687.jpg?138)
  ![photo](http://roboticfga.weebly.com/uploads/1/0/5/4/10544324/5971354_orig.png)
+
 Bloc de programmation
 
 Capteur photosensible
 Le capteur photosensible permet au robot de faire la distinction entre la lumière et l'obscurité, du plus clair (100%) au plus sombre (0%). Il se branche dans le port 3.
+
  ![photo](http://roboticfga.weebly.com/uploads/1/0/5/4/10544324/4445694.jpg?120)
  ![photo](http://roboticfga.weebly.com/uploads/1/0/5/4/10544324/6310567.png)
+
 Bloc de programmation
 
 Capteur ultrasons
 Le capteur ultrasons permet au robot de voir et reconnaître des objets, d'éviter des obstacles, de mesurer des distances et de détecter des mouvements. Il est efficace entre 8 cm et 255 cm. Il se branche dans le port 4.
  
  ![photo](http://roboticfga.weebly.com/uploads/1/0/5/4/10544324/5952925.jpg?171)
-
  ![photo](http://roboticfga.weebly.com/uploads/1/0/5/4/10544324/2584191_orig.png)
 
 Bloc de programmation
