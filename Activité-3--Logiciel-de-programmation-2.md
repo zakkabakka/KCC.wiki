@@ -30,28 +30,42 @@ Quelles ont été vos difficultés lors de la programmation du robot?
 Activité 4
 Survol du logiciel en 10 étapes
 1. Icône du logiciel sur le bureau
+
  ![photo](http://roboticfga.weebly.com/uploads/1/0/5/4/10544324/___1087051_orig.png)
+
 2. Fenêtre initiale du logiciel
+
  ![photo](http://roboticfga.weebly.com/uploads/1/0/5/4/10544324/___2692199.png)
 
 3. Interface de programmation
+
  ![photo](http://roboticfga.weebly.com/uploads/1/0/5/4/10544324/___8918816.png)
 Cliquer sur l'image pour l'agrandir.
 4. Le bloc « déplacer »
+
  ![photo](http://roboticfga.weebly.com/uploads/1/0/5/4/10544324/___946931.jpg)
 Cliquer sur l'image pour l'agrandir.
+
 5. Le bloc « Attendre »
+
  ![photo](http://roboticfga.weebly.com/uploads/1/0/5/4/10544324/___9584483.jpg)
 Cliquer sur l'image pour l'agrandir.
+
 6. Le bloc « Son »
+
  ![photo](http://roboticfga.weebly.com/uploads/1/0/5/4/10544324/__4003941.png)
 Cliquer sur l'image pour l'agrandir.
+
 7. Le bloc « Afficher »
+
   ![photo](http://roboticfga.weebly.com/uploads/1/0/5/4/10544324/__9863287.png)
 Cliquer sur l'image pour l'agrandir.
+
 8. Le bloc « Boucle »
+
   ![photo](http://roboticfga.weebly.com/uploads/1/0/5/4/10544324/__8721945.png)
 Cliquer sur l'image pour l'agrandir.
+
 9. Pour faire tourner le robot 
 (source : http://www.sitedunxt.fr/articles/print.php?id=13)
 
