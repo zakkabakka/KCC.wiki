@@ -5,7 +5,7 @@
 - [Activité d'introduction] (https://github.com/zakkabakka/KCC/wiki/Activit%C3%A9-d'introduction)
 - [Activité 1 L'Inventaire des pièces du kit NXT] (https://github.com/zakkabakka/KCC/wiki/Activit%C3%A9-1--L'inventaire-des-pi%C3%A8ces-du-kit-NXT)
 - [Activité 2 Montage d'un robot] (https://github.com/zakkabakka/KCC/wiki/Activit%C3%A9-2--Montage-d'un-robot)
-- [Activité 2 Montage d'un robot] (https://github.com/zakkabakka/KCC/wiki/Activit%C3%A9-2--Montage-d'un-robot)
+- [Activité 3 Logiciel de programmation ] (https://github.com/zakkabakka/KCC/wiki/Activit%C3%A9-3--Logiciel-de-programmation-2)
 - [Activité 2 Montage d'un robot] (https://github.com/zakkabakka/KCC/wiki/Activit%C3%A9-2--Montage-d'un-robot)
 - [Activité 2 Montage d'un robot] (https://github.com/zakkabakka/KCC/wiki/Activit%C3%A9-2--Montage-d'un-robot)
 * [Niveau 2] (http://roboticfga.weebly.com/cours-2.html)
