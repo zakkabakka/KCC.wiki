@@ -3,6 +3,7 @@
 ## Sessions Initiation (8 sessions)
 * [Niveau 1] (http://roboticfga.weebly.com/cours-1-programmation-et-construction.html)
 - [Activité d'introduction] (https://github.com/zakkabakka/KCC/wiki/Activit%C3%A9-d'introduction)
+- [Activité 1 L'Inventaire des pièces du kit NXT] (https://github.com/zakkabakka/KCC/wiki/Activit%C3%A9-1--L'inventaire-des-pi%C3%A8ces-du-kit-NXT)
 * [Niveau 2] (http://roboticfga.weebly.com/cours-2.html)
 [Ressources] (http://roboticfga.weebly.com/robotique-en-math.html)
 
