@@ -28,7 +28,7 @@ Fixer-les au robot comme sur la figure ci-dessous.
 Montage du moteur horizontal et du bras
 
  ![Photo](http://roboticfga.weebly.com/uploads/1/0/5/4/10544324/8148309.jpg?340)
-Cliquer sur le lien pour accéder au plan de montage
+Cliquer sur le lien pour accéder au plan de [Montage](http://roboticfga.weebly.com/uploads/1/0/5/4/10544324/montage_mot_horiz_bras.pdf)
 
 Balle sur support (pneu 4 X 4)
 
