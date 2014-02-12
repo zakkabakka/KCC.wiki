@@ -1,4 +1,3 @@
-
 Description : Dans cette activité, vous apprendrez à programmer votre robot pour qu'il se déplace sur des distances données.
 
 Matériel requis : 
@@ -66,4 +65,5 @@ Lorsque plusieurs blocs se répètent, il est plus efficace et moins long d'ins�
 
 
 Comment avez-vous procédé pour relever ce défi?
+
 Quelles ont été vos difficultés?
