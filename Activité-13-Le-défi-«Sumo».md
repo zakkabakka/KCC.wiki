@@ -5,7 +5,11 @@ Ordinateur
 Robot
 Tapis Sumo
 Le sumo
+
+
 ![Photo](http://roboticfga.weebly.com/uploads/1/0/5/4/10544324/_7879309.png)
+
+
 Le sumo est un sport de lutte japonaise. Le combat sumo se caractérise par le gabarit des lutteurs ainsi que par les nombreux rites traditionnels qui entourent les combats.
 
 Le combat débute au signal de l'arbitre. Après une phase d'observation, les lutteurs doivent toucher le sol avec leurs deux mains pour accepter le combat. La confrontation physique peut alors commencer, les deux protagonistes s'élancent l'un vers l'autre, le but étant d'éjecter l'adversaire hors du cercle de combat ou de lui faire toucher le sol par une autre partie du corps que la plante des pieds. 
