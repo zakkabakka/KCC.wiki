@@ -1,6 +1,8 @@
 ## Session découverte
 
 ## [Sessions Initiation](https://docs.google.com/document/d/1p1NmMg8ZwfXfvPyKB-7nR3d2pg9EGlZqZasGHjFjK00/edit?usp=sharing) (8 sessions)
+
+## Ressources pour les formateurs (à consulter uniquement pour se former)
 * [Niveau 1] (http://roboticfga.weebly.com/cours-1-programmation-et-construction.html)
 - [Activité d'introduction] (https://github.com/zakkabakka/KCC/wiki/Activit%C3%A9-d'introduction)
 - [Activité 1 L'Inventaire des pièces du kit NXT] (https://github.com/zakkabakka/KCC/wiki/Activit%C3%A9-1--L'inventaire-des-pi%C3%A8ces-du-kit-NXT)
