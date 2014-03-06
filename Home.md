@@ -12,7 +12,7 @@ Bienvenue sur le wiki de KCC, notre base de connaissance !
 
 [Parcours Lego] (https://github.com/zakkabakka/KCC/wiki/Parcours-Lego)
 
-Parcours impression 3D
+[Parcours impression 3D] (https://github.com/zakkabakka/KCC/wiki/Parcours-Impression-3D)
 
 Parcours DIY
 
