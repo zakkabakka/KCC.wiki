@@ -1,4 +1,4 @@
-### Session Découverte
+### [Session Découverte] (https://github.com/zakkabakka/KCC/wiki/Session-d%C3%A9couverte-Scratch)
 
 ### [Parcours initiation 8 séances](https://docs.google.com/document/d/18NTn_QOEjeDfEwpvG6DJzThbhnpDeT5In3e0gw6ww_0)
 
