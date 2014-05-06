@@ -2,6 +2,11 @@
 
 ### [Parcours initiation 8 séances](https://docs.google.com/document/d/18NTn_QOEjeDfEwpvG6DJzThbhnpDeT5In3e0gw6ww_0)
 
+### [Mini Session Scratch] (https://docs.google.com/document/d/1KKda3aK8QASz1a9oc01GxMhZ9_q7wPGqZZhD4wlVCaE/edit)
+* [Questionnaire en amont de l'atelier] ()
+* [Evaluation en aval de l'atelier] ()
+Chacun doit être rempli par l'enfant accompagné du formateur
+
 ### Ressources pédagogiques en +
 
 * [Ressources pédagogiques et projets à réaliser] (http://squeaki.recitmst.qc.ca/PageAccueil)
