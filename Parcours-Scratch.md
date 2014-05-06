@@ -2,6 +2,12 @@
 
 ### [Parcours initiation 8 séances](https://docs.google.com/document/d/18NTn_QOEjeDfEwpvG6DJzThbhnpDeT5In3e0gw6ww_0)
 
+
+
+
+
+
+
 * [Ressources pédagogiques et projets à réaliser] (http://squeaki.recitmst.qc.ca/PageAccueil)
 
 * [Scratch et contrôlleurs] (http://wiki.scratch.mit.edu/wiki/How_to_Connect_to_the_Physical_World)
