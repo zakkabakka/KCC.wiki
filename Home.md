@@ -14,7 +14,7 @@ Bienvenue sur le wiki de KCC, notre base de connaissance !
 
 [Parcours impression 3D] (https://github.com/zakkabakka/KCC/wiki/Parcours-Impression-3D)
 
-Parcours Kodu
+[Parcours Kodu] (https://github.com/zakkabakka/KCC/wiki/Parcours-Kodu)
 
 Parcours DIY
 
