@@ -10,6 +10,10 @@ Bienvenue sur le wiki de KCC, notre base de connaissance !
 
 [Parcours Scratch](https://github.com/zakkabakka/KCC/wiki/Parcours-Scratch)
 
+[Atelier Scratch niveau 1](https://docs.google.com/document/d/1vOFB7rdL833l1DDP1PhW5wKAMPVtTLd2zMtJRFM-Qmc/edit?usp=sharing)
+
+[Atelier Scratch niveau 2](https://docs.google.com/document/d/16l5hQVc6YzN_WXXqnYjhpB_K6Qm9hJhK3mVSMqJH2Js/edit?usp=sharing)
+
 [Parcours Lego] (https://github.com/zakkabakka/KCC/wiki/Parcours-Lego)
 
 [Parcours impression 3D] (https://github.com/zakkabakka/KCC/wiki/Parcours-Impression-3D)
