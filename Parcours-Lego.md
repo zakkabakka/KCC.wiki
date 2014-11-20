@@ -1,7 +1,6 @@
 ## [Session découverte] (https://docs.google.com/a/kherfi.com/document/d/1OZABbDIv_vAVbtBAJX4gxZlJsJptKh6NmxGRa75LhwA/edit?usp=sharing)
 
-## [Session inititaion](4 sessions) (https://docs.google.com/a/kherfi.com/document/d/14r4AV4tFa15jSuzg6jSTCTtXVR7kpDWq5TvJZXtKSiY/edit?usp=sharing
-)
+## [Session inititaion](https://docs.google.com/a/kherfi.com/document/d/14r4AV4tFa15jSuzg6jSTCTtXVR7kpDWq5TvJZXtKSiY/edit?usp=sharing) (4 sessions) 
 
 ## [Sessions Initiation](https://docs.google.com/document/d/1p1NmMg8ZwfXfvPyKB-7nR3d2pg9EGlZqZasGHjFjK00/edit?usp=sharing) (8 sessions)
 
