@@ -2,9 +2,10 @@ Description: Dans cette activité, vous serez initiés à l'utilisation du logic
 Matériel requis : 
 Ordinateur
 Robot
-1. Survol du logiciel
-Survol du logiciel de programmation en groupe.
+
+1. Survol du logiciel de programmation en groupe.
 2. Faire déplacer le robot 
+
 Voici votre premier défi de programmation. Une fois terminé, en faire la démonstration à l'enseignant.
 Note: au besoin, consulter la partie "Survol du logiciel en 10 étapes" de cette activité (ci-dessous), qui fait un survol de quelques blocs de programmation du logiciel.
 Instructions de programmation:
