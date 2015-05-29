@@ -1,4 +1,4 @@
-Bienvenue sur le wiki de KCC, notre base de connaissance !
+### Bienvenue sur le wiki de KCC, notre base de connaissance !
 
 ## Ressources d'apprentissage
 
@@ -13,6 +13,8 @@ Bienvenue sur le wiki de KCC, notre base de connaissance !
 [Atelier Scratch niveau 1](https://docs.google.com/document/d/1vOFB7rdL833l1DDP1PhW5wKAMPVtTLd2zMtJRFM-Qmc/edit?usp=sharing)
 
 [Atelier Scratch niveau 2](https://docs.google.com/document/d/16l5hQVc6YzN_WXXqnYjhpB_K6Qm9hJhK3mVSMqJH2Js/edit?usp=sharing)
+
+### [Fiche d'atelier Scratch](https://github.com/zakkabakka/KCC/wiki/Fiche-d%27ateliers-Scratch)
 
 [Parcours Lego] (https://github.com/zakkabakka/KCC/wiki/Parcours-Lego)
 
