@@ -10,7 +10,7 @@
 
 * [Ressources pédagogiques et projets à réaliser] (http://squeaki.recitmst.qc.ca/PageAccueil)
 
-* [Scratch et contrôlleurs] (http://wiki.scratch.mit.edu/wiki/How_to_Connect_to_the_Physical_World)
+* [Scratch et contrôlleurs] (https://en.scratch-wiki.info/wiki/How_to_Connect_to_the_Physical_World)
 Contrôlleurs : MaKey MaKey, Lego, PicoBoard, Kinect2Scratch
 
 * Scratch et LEGO WeDo : les ressources sont [ici] (http://info.scratch.mit.edu/wedo) et [là] (http://info.scratch.mit.edu/WeDo/Tutorial)
